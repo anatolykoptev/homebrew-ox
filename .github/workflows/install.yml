@@ -1,0 +1,31 @@
+name: install
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@main
+      - name: Install from this checkout
+        run: |
+          brew tap-new --no-git local/ox
+          cp Formula/*.rb "$(brew --repository)/Library/Taps/local/homebrew-ox/Formula/"
+          brew trust --tap local/ox || true
+          brew install local/ox/oxmcp
+      - name: Formula test
+        run: brew test local/ox/oxmcp
+      - name: Run the binaries
+        run: |
+          oxmcp --version
+          oxmcp-tool --help >/dev/null
