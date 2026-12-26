@@ -5,23 +5,23 @@ class Oxmcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/anatolykoptev/oxmcp/releases/download/v0.4.7/oxmcp-0.4.7-aarch64-apple-darwin.tar.gz"
-      sha256 "a19abbd71c78079a7b42adefa71354e855f916b903be85da90c8fe07cb9ad2e2"
+      url "https://github.com/anatolykoptev/oxmcp/releases/download/v0.5.0/oxmcp-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3b26db8a38a8f79f1a0c3e8da6909811b4ab544a73f5626de9c4a41d74ff4002"
     end
     on_intel do
-      url "https://github.com/anatolykoptev/oxmcp/releases/download/v0.4.7/oxmcp-0.4.7-x86_64-apple-darwin.tar.gz"
-      sha256 "3b3583805f325cc3f7e444651d93731ea8df99c285847d5b4d8b3ede8b59fe04"
+      url "https://github.com/anatolykoptev/oxmcp/releases/download/v0.5.0/oxmcp-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "47349f48ef65c827ebbb94ccd7966cbc1ad0eff5c5ecf04192467688c13cadb0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/anatolykoptev/oxmcp/releases/download/v0.4.7/oxmcp-0.4.7-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9409415749dca9a3a36cae37187805811e73205bf8928c6c3d7d69adff28a8b1"
+      url "https://github.com/anatolykoptev/oxmcp/releases/download/v0.5.0/oxmcp-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f2c8b93d352fda34938220246b7841c77d60052e667b7a279e4985407e994a3e"
     end
     on_intel do
-      url "https://github.com/anatolykoptev/oxmcp/releases/download/v0.4.7/oxmcp-0.4.7-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "12f3bde1d92a6a4ef14cea6fc1880ebefa5ae732dc2ddb76b61bbbe71c8d3dec"
+      url "https://github.com/anatolykoptev/oxmcp/releases/download/v0.5.0/oxmcp-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a6f6995ff61533e9562724d35306936e731e08ed0527f4e987534b26ae86843b"
     end
   end
 
